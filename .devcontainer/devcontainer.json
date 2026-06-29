@@ -13,7 +13,7 @@
         "ghcr.io/rocker-org/devcontainer-features/apt-packages:1": {
             "packages": "iputils-ping,dnsutils,xmlsec1"
         },
-        "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+        "ghcr.io/devcontainers/features/docker-in-docker:4": {}
     },
     "customizations": {
         "vscode": {
